@@ -170,3 +170,29 @@ Then run:
 
   `python g_eval.py --read_file test_response_200.jsonl --api_key OPENAI_API_KEY  --model_type gpt-4o-mini-2024-07-18`
 
+
+
+## Citation
+
+Please cite as:
+```
+@inproceedings{kim-kim-2026-mental,
+    title = "A Mental State Extraction Dataset for Theory-of-Mind-based Reasoning in Emotional Support Conversations",
+    author = "Kim, Seulgi  and
+      Kim, Harksoo",
+    editor = "Piperidis, Stelios  and
+      Bel, N{\'u}ria  and
+      van den Heuvel, Henk  and
+      Ide, Nancy  and
+      Krek, Simon  and
+      Toral, Antonio",
+    booktitle = "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+    month = may,
+    year = "2026",
+    address = "Palma de Mallorca, Spain",
+    publisher = "ELRA Language Resource Association",
+    url = "https://aclanthology.org/2026.lrec-1.212/",
+    doi = "10.63317/4tu3bpftvd9b",
+    pages = "2705--2723"
+}
+```
